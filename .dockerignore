@@ -1,0 +1,10 @@
+.git
+.gitignore
+*.class
+travelmate.db
+travelmate.db-journal
+travelmate.db-wal
+travelmate.db-shm
+run.bat
+README.md
+README.txt
